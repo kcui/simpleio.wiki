@@ -10,7 +10,7 @@ A Bloom filter is a probabilistic data structure which returns whether an elemen
 ### Time usage
 The creation of a Bloom filter with 1 million randomly generated strings (using Java's `UUID.randomUUID()`) and a false positive tolerance of 1% takes approximately 4500 ms on average  
 
-`timer
+> timer
              count = 10
          mean rate = 0.26 calls/second
      1-minute rate = 0.23 calls/second
@@ -25,4 +25,4 @@ The creation of a Bloom filter with 1 million randomly generated strings (using 
               95% <= 4283.97 milliseconds
               98% <= 4283.97 milliseconds
               99% <= 4283.97 milliseconds
-            99.9% <= 4283.97 milliseconds`
+            99.9% <= 4283.97 milliseconds
