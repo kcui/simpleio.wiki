@@ -27,7 +27,6 @@ count = 40
               99% <= 4247.38 milliseconds
             99.9% <= 4247.38 milliseconds
 ```
-
 `.mightContain` call time of 10000 strings from the Bloom filter, for strings accessed with a `.get` call from an `ArrayList`:
 ```
              count = 10000
