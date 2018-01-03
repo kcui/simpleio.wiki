@@ -28,7 +28,7 @@ count = 40
             99.9% <= 4247.38 milliseconds
 ```
 
-Retrieval time of 10000 strings from the Bloom filter, for strings that do exist in the structure:
+`.mightContain` call time of 10000 strings from the Bloom filter, for strings accessed with a `.get` call from an `ArrayList`:
 ```
              count = 10000
          mean rate = 0.00 calls/millisecond
@@ -46,7 +46,8 @@ Retrieval time of 10000 strings from the Bloom filter, for strings that do exist
               99% <= 4.74 microseconds
             99.9% <= 14.59 microseconds
 ```
-Retrieval time for strings not in the data structure:
+
+`.mightContain` call time for strings passed in raw:
 ```
              count = 10000
          mean rate = 0.00 calls/millisecond
