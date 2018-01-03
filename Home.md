@@ -68,4 +68,4 @@ count = 40
 ### Memory usage
 With a predefined size of 1 million strings and a false positive tolerance of 1%, the size of the data structure is 9,585,008 bits, roughly 1.2 MB, translating to about 9.6 bits/element. Lowering the false positive tolerance by a factor of 10 to 0.1% increases the memory to 14,377,600 bits, or roughly 1.8 MB.
 
-The size increase of the data structure, provided the false positive tolerance remains the same, is exactly linear, meaning that 2 million strings @ a tolerance of 1% takes 9,585,008 * 2 bits. 
+The size increase of the data structure, provided the false positive tolerance remains the same, is exactly linear, meaning that 2 million strings @ a tolerance of 1% takes 2(9,585,008) = 19170016 bits. 
