@@ -10,7 +10,8 @@ A Bloom filter is a probabilistic data structure which returns whether an elemen
 ### Time usage
 The creation of a Bloom filter with 1 million randomly generated strings (using Java's `UUID.randomUUID()`) and a false positive tolerance of 1% takes approximately 3700 ms on average with a sample size of 40 runs: 
 
-```             count = 40
+```             
+count = 40
          mean rate = 0.27 calls/second
      1-minute rate = 0.25 calls/second
      5-minute rate = 0.22 calls/second
@@ -24,7 +25,42 @@ The creation of a Bloom filter with 1 million randomly generated strings (using 
               95% <= 4151.81 milliseconds
               98% <= 4247.38 milliseconds
               99% <= 4247.38 milliseconds
-            99.9% <= 4247.38 milliseconds```
+            99.9% <= 4247.38 milliseconds
+```
 
-dfkjdkfj
-
+Retrieval time of 10000 strings from the Bloom filter, for strings that do exist in the structure:
+```
+             count = 10000
+         mean rate = 0.00 calls/millisecond
+     1-minute rate = 0.00 calls/millisecond
+     5-minute rate = 0.00 calls/millisecond
+    15-minute rate = 0.00 calls/millisecond
+               min = 0.62 microseconds
+               max = 27.49 microseconds
+              mean = 1.39 microseconds
+            stddev = 1.16 microseconds
+            median = 1.12 microseconds
+              75% <= 1.44 microseconds
+              95% <= 2.90 microseconds
+              98% <= 3.67 microseconds
+              99% <= 4.74 microseconds
+            99.9% <= 14.59 microseconds
+```
+Retrieval time for strings not in the data structure:
+```
+             count = 10000
+         mean rate = 0.00 calls/millisecond
+     1-minute rate = 0.00 calls/millisecond
+     5-minute rate = 0.00 calls/millisecond
+    15-minute rate = 0.00 calls/millisecond
+               min = 0.29 microseconds
+               max = 3.89 microseconds
+              mean = 0.52 microseconds
+            stddev = 0.39 microseconds
+            median = 0.40 microseconds
+              75% <= 0.58 microseconds
+              95% <= 1.44 microseconds
+              98% <= 1.90 microseconds
+              99% <= 2.18 microseconds
+            99.9% <= 3.39 microseconds
+```
