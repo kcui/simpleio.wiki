@@ -24,7 +24,7 @@ The creation of a Bloom filter with 1 million randomly generated strings (using 
               95% <= 4151.81 milliseconds
               98% <= 4247.38 milliseconds
               99% <= 4247.38 milliseconds
-            99.9% <= 4247.38 milliseconds
+            99.9% <= 4247.38 milliseconds```
 
 dfkjdkfj
 
