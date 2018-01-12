@@ -129,4 +129,4 @@ The creation of an MPH with 1 million randomly generated strings (using Java's `
             99.9% <= 39.33 microseconds
 ```
 ### Memory usage
-With a predefined size of 1 million strings, the size of the data structure is 3,295,485 bytes, or 26,363,880 bits, measured through Sux4J's BinIO and Java's ObjectOutputStream.
+With a predefined size of 1 million strings, the size of the data structure is 3,295,485 bytes, or 26,363,880 bits, measured through Sux4J's BinIO and Java's ObjectOutputStream. The size of this data structure is much higher  relative to the Bloom filter's, and it due to the fact that it stores object data, or satellite data, within the data structure itself. 
